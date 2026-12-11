@@ -39,4 +39,24 @@ Saleh Shahbazli
 
 ## Academic Project
 
-Created for SITE 1101 - Principles of Information Systems.
+Created for SITE 1101 - Principles of Information Systems. 
+## Community & Team Projects
+
+### Hour of Code
+Worked with my team to visit a school and introduce students to ADA University and the basics of coding. We shared our knowledge and encouraged students to explore technology.
+
+### Robotics
+Worked with my team to build and program a LEGO Mindstorms EV3 robot. We used motors and sensors to help the robot follow predefined lines.
+
+### Logic Gates
+Worked with my team to construct and test basic logic gates using electronic components. We explored how digital circuits work.
+
+## Personal Interests
+
+- Cars and automotive technology.
+- Football and Qarabağ FK.
+- Programming and learning new technologies.
+
+## Future Goals
+
+I aim to improve my programming skills, develop creative projects, and gain more experience in the field of technology.
